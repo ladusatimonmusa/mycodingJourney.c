@@ -2,7 +2,7 @@
 #include <conio.h>
 int main()
 {
-	printf("Hello\nWorld\n");
+	printf("Hello \nWorld\n");
 //	1.Declare and initialise basic variables
 int age = 20;
 float gpa = 3.85f;
@@ -14,6 +14,5 @@ printf("GPA: %.2f\n",gpa);
 printf("PI: %.11lf\n",pi);
 getch();
 printf("Letter: %c\n",letter);
-printf("Hello \nSatimon");
 	return 0;
 }
