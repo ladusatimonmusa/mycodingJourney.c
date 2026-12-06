@@ -1,4 +1,4 @@
-nn#include <stdio.h>
+#include <stdio.h>
 main()
 {
 	float side,area,perimeter;
